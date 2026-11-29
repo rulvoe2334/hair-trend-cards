@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1920" viewBox="0 0 1080 1920">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#16120e"/>
+      <stop offset="55%" stop-color="#1d1712"/>
+      <stop offset="100%" stop-color="#120e0b"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#b98f3f"/>
+      <stop offset="50%" stop-color="#f0d9a0"/>
+      <stop offset="100%" stop-color="#b98f3f"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#e8c874" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#e8c874" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1080" height="1920" fill="url(#bg)"/>
+
+  <circle cx="860" cy="330" r="420" fill="url(#glow)"/>
+  <circle cx="200" cy="1550" r="380" fill="url(#glow)"/>
+
+  <!-- top safe-zone frame ornament -->
+  <line x1="90" y1="250" x2="990" y2="250" stroke="#4a3f2f" stroke-width="1.5" opacity="0.6"/>
+  <g transform="translate(540,250)">
+    <circle r="4" fill="#e8c874"/>
+  </g>
+
+  <text x="540" y="235" text-anchor="middle" font-family="WenQuanYi Zen Hei" font-size="26" letter-spacing="8" fill="#b9a67c">SALON TREND FORECAST</text>
+
+  <!-- Title -->
+  <text x="540" y="400" text-anchor="middle" font-family="WenQuanYi Zen Hei" font-size="92" font-weight="bold" fill="url(#gold)">今日美髮時尚趨勢</text>
+
+  <!-- Date -->
+  <text x="540" y="470" text-anchor="middle" font-family="WenQuanYi Zen Hei" font-size="36" fill="#cdbfa0" letter-spacing="2">2026 年 11 月 29 日</text>
+
+  <line x1="390" y1="520" x2="690" y2="520" stroke="url(#gold)" stroke-width="2"/>
+
+  <!-- Highlights -->
+  <g font-family="WenQuanYi Zen Hei" fill="#f5efe0">
+
+    <circle cx="112" cy="648" r="7" fill="#e8c874"/>
+    <text x="150" y="662" font-size="46" font-weight="bold">髮色霧感茶棕當道</text>
+    <text x="150" y="718" font-size="46" font-weight="bold">白髮共存染更自然</text>
+
+    <circle cx="112" cy="850" r="7" fill="#e8c874"/>
+    <text x="150" y="864" font-size="46" font-weight="bold">短髮狼尾、鎖骨髮</text>
+    <text x="150" y="920" font-size="46" font-weight="bold">層次感詢問度最高</text>
+
+    <circle cx="112" cy="1052" r="7" fill="#e8c874"/>
+    <text x="150" y="1066" font-size="46" font-weight="bold">Dior 聖誕動畫吸睛</text>
+    <text x="150" y="1122" font-size="46" font-weight="bold">Chanel 煙燻妝回歸</text>
+
+    <circle cx="112" cy="1254" r="7" fill="#e8c874"/>
+    <text x="150" y="1268" font-size="46" font-weight="bold">自然柔霧色系當道</text>
+    <text x="150" y="1324" font-size="46" font-weight="bold">取代高彩度誇張染髮</text>
+
+    <circle cx="112" cy="1456" r="7" fill="#e8c874"/>
+    <text x="150" y="1470" font-size="46" font-weight="bold">TikTok 走向搜尋化</text>
+    <text x="150" y="1526" font-size="46" font-weight="bold">Reels 更重氛圍質感</text>
+
+  </g>
+
+  <line x1="390" y1="1600" x2="690" y2="1600" stroke="url(#gold)" stroke-width="2"/>
+  <text x="540" y="1650" text-anchor="middle" font-family="WenQuanYi Zen Hei" font-size="26" letter-spacing="6" fill="#b9a67c">DAILY HAIR &amp; BEAUTY TREND</text>
+
+  <line x1="90" y1="1670" x2="990" y2="1670" stroke="#4a3f2f" stroke-width="1.5" opacity="0.6"/>
+</svg>
