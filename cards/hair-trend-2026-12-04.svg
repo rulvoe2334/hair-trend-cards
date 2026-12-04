@@ -1,0 +1,90 @@
+<svg width="1080" height="1920" viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1b1712"/>
+      <stop offset="55%" stop-color="#211c15"/>
+      <stop offset="100%" stop-color="#141210"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#C8A862"/>
+      <stop offset="50%" stop-color="#EFDBA6"/>
+      <stop offset="100%" stop-color="#C8A862"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="38%" r="60%">
+      <stop offset="0%" stop-color="#3a2f1c" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#1b1712" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1080" height="1920" fill="url(#bg)"/>
+  <rect width="1080" height="1920" fill="url(#glow)"/>
+
+  <!-- outer frame -->
+  <rect x="56" y="300" width="968" height="1320" fill="none" stroke="#C8A862" stroke-opacity="0.35" stroke-width="1.5"/>
+  <rect x="72" y="316" width="936" height="1288" fill="none" stroke="#C8A862" stroke-opacity="0.18" stroke-width="1"/>
+
+  <!-- top ornament -->
+  <g transform="translate(540,372)">
+    <line x1="-150" y1="0" x2="-40" y2="0" stroke="url(#gold)" stroke-width="2"/>
+    <line x1="150" y1="0" x2="40" y2="0" stroke="url(#gold)" stroke-width="2"/>
+    <circle cx="0" cy="0" r="7" fill="none" stroke="url(#gold)" stroke-width="2"/>
+    <circle cx="0" cy="0" r="2.5" fill="#EFDBA6"/>
+  </g>
+
+  <text x="540" y="470" text-anchor="middle" font-family="WenQuanYi Zen Hei" font-size="78" font-weight="bold" fill="#F6EFE1" letter-spacing="6">今日美髮時尚趨勢</text>
+  <text x="540" y="540" text-anchor="middle" font-family="WenQuanYi Zen Hei" font-size="34" fill="#C8A862" letter-spacing="8">2026 . 12 . 04</text>
+
+  <g transform="translate(540,590)">
+    <line x1="-180" y1="0" x2="180" y2="0" stroke="url(#gold)" stroke-width="1.5"/>
+  </g>
+
+  <!-- Highlight 1 -->
+  <g transform="translate(140,680)">
+    <text x="0" y="0" font-family="WenQuanYi Zen Hei" font-size="44" fill="#EFDBA6" font-weight="bold">01</text>
+    <line x1="0" y1="20" x2="66" y2="20" stroke="#C8A862" stroke-width="2"/>
+    <text x="0" y="76" font-family="WenQuanYi Zen Hei" font-size="40" fill="#F6EFE1" font-weight="bold">漸層融色技法當紅,三色手刷打造光澤感</text>
+    <text x="0" y="118" font-family="WenQuanYi Zen Hei" font-size="28" fill="#C9BFA5">絲絨棕、奶油金最受指定,深髮需局部打亮顯色</text>
+  </g>
+
+  <!-- Highlight 2 -->
+  <g transform="translate(140,860)">
+    <text x="0" y="0" font-family="WenQuanYi Zen Hei" font-size="44" fill="#EFDBA6" font-weight="bold">02</text>
+    <line x1="0" y1="20" x2="66" y2="20" stroke="#C8A862" stroke-width="2"/>
+    <text x="0" y="76" font-family="WenQuanYi Zen Hei" font-size="40" fill="#F6EFE1" font-weight="bold">LV耶誕禮物系列登場,換上節慶裝飾</text>
+    <text x="0" y="118" font-family="WenQuanYi Zen Hei" font-size="28" fill="#C9BFA5">插畫限定小皮件,帶動沙龍晚宴盤髮詢問</text>
+  </g>
+
+  <!-- Highlight 3 -->
+  <g transform="translate(140,1040)">
+    <text x="0" y="0" font-family="WenQuanYi Zen Hei" font-size="44" fill="#EFDBA6" font-weight="bold">03</text>
+    <line x1="0" y1="20" x2="66" y2="20" stroke="#C8A862" stroke-width="2"/>
+    <text x="0" y="76" font-family="WenQuanYi Zen Hei" font-size="40" fill="#F6EFE1" font-weight="bold">女生中長髮奪冠,男生少年剪詢問最高</text>
+    <text x="0" y="118" font-family="WenQuanYi Zen Hei" font-size="28" fill="#C9BFA5">富貴千金捲、碎瀏海詢問度同步攀升</text>
+  </g>
+
+  <!-- Highlight 4 -->
+  <g transform="translate(140,1220)">
+    <text x="0" y="0" font-family="WenQuanYi Zen Hei" font-size="44" fill="#EFDBA6" font-weight="bold">04</text>
+    <line x1="0" y1="20" x2="66" y2="20" stroke="#C8A862" stroke-width="2"/>
+    <text x="0" y="76" font-family="WenQuanYi Zen Hei" font-size="40" fill="#F6EFE1" font-weight="bold">Pantone雲舞白當紅,低彩度髮色成主流</text>
+    <text x="0" y="118" font-family="WenQuanYi Zen Hei" font-size="28" fill="#C9BFA5">冷霧棕、黑茶色最受指定,呼應留白高級調性</text>
+  </g>
+
+  <!-- Highlight 5 -->
+  <g transform="translate(140,1400)">
+    <text x="0" y="0" font-family="WenQuanYi Zen Hei" font-size="44" fill="#EFDBA6" font-weight="bold">05</text>
+    <line x1="0" y1="20" x2="66" y2="20" stroke="#C8A862" stroke-width="2"/>
+    <text x="0" y="76" font-family="WenQuanYi Zen Hei" font-size="40" fill="#F6EFE1" font-weight="bold">實境教學+迷思破解衝流量正夯</text>
+    <text x="0" y="118" font-family="WenQuanYi Zen Hei" font-size="28" fill="#C9BFA5">公開價目表更吸粉,收藏率贏過純美照</text>
+  </g>
+
+  <!-- bottom ornament -->
+  <g transform="translate(540,1555)">
+    <line x1="-150" y1="0" x2="-40" y2="0" stroke="url(#gold)" stroke-width="2"/>
+    <line x1="150" y1="0" x2="40" y2="0" stroke="url(#gold)" stroke-width="2"/>
+    <circle cx="0" cy="0" r="7" fill="none" stroke="url(#gold)" stroke-width="2"/>
+    <circle cx="0" cy="0" r="2.5" fill="#EFDBA6"/>
+  </g>
+
+  <text x="540" y="1595" text-anchor="middle" font-family="WenQuanYi Zen Hei" font-size="26" fill="#C8A862" letter-spacing="6">HAIR TREND DAILY</text>
+</svg>
