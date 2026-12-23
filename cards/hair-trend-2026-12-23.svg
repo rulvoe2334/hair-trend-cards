@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1920" viewBox="0 0 1080 1920">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1a1210"/>
+      <stop offset="55%" stop-color="#201512"/>
+      <stop offset="100%" stop-color="#2d1813"/>
+    </linearGradient>
+    <linearGradient id="goldLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#d4af7a" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#d4af7a" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#d4af7a" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="20%" r="70%">
+      <stop offset="0%" stop-color="#4a2c1d" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#4a2c1d" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1080" height="1920" fill="url(#bg)"/>
+  <rect width="1080" height="1920" fill="url(#glow)"/>
+
+  <line x1="56" y1="270" x2="56" y2="1650" stroke="#6b5440" stroke-width="1.5" opacity="0.45"/>
+  <line x1="1024" y1="270" x2="1024" y2="1650" stroke="#6b5440" stroke-width="1.5" opacity="0.45"/>
+
+  <text x="540" y="320" font-family="WenQuanYi Zen Hei" font-size="26" letter-spacing="6" fill="#b89b6e" text-anchor="middle">DAILY HAIR &amp; FASHION TREND</text>
+
+  <text x="540" y="410" font-family="WenQuanYi Zen Hei" font-size="78" font-weight="bold" fill="#ecd3a0" text-anchor="middle">今日美髮時尚趨勢</text>
+
+  <text x="540" y="470" font-family="WenQuanYi Zen Hei" font-size="34" fill="#f3ece0" text-anchor="middle" letter-spacing="3">2026 年 12 月 23 日</text>
+
+  <line x1="150" y1="520" x2="480" y2="520" stroke="url(#goldLine)" stroke-width="2"/>
+  <line x1="600" y1="520" x2="930" y2="520" stroke="url(#goldLine)" stroke-width="2"/>
+  <text x="540" y="530" font-family="WenQuanYi Zen Hei" font-size="26" fill="#d4af7a" text-anchor="middle">&#9670;</text>
+
+  <!-- Highlight 1 -->
+  <g>
+    <circle cx="140" cy="640" r="36" fill="none" stroke="#d4af7a" stroke-width="2"/>
+    <text x="140" y="651" font-family="WenQuanYi Zen Hei" font-size="30" fill="#d4af7a" text-anchor="middle">01</text>
+    <text x="210" y="632" font-family="WenQuanYi Zen Hei" font-size="46" font-weight="bold" fill="#ecd3a0">Pantone 2027 年度代表色</text>
+    <text x="210" y="686" font-family="WenQuanYi Zen Hei" font-size="30" fill="#e3dccf">Aqua Splash．水感海洋藍綠登場</text>
+    <line x1="90" y1="748" x2="990" y2="748" stroke="#6b5440" stroke-width="1" opacity="0.4"/>
+  </g>
+
+  <!-- Highlight 2 -->
+  <g>
+    <circle cx="140" cy="858" r="36" fill="none" stroke="#d4af7a" stroke-width="2"/>
+    <text x="140" y="869" font-family="WenQuanYi Zen Hei" font-size="30" fill="#d4af7a" text-anchor="middle">02</text>
+    <text x="210" y="850" font-family="WenQuanYi Zen Hei" font-size="46" font-weight="bold" fill="#ecd3a0">髮色主流：霧感冷棕當家</text>
+    <text x="210" y="904" font-family="WenQuanYi Zen Hei" font-size="30" fill="#e3dccf">可可棕．奶霧亞麻棕．免漂不顯黃</text>
+    <line x1="90" y1="966" x2="990" y2="966" stroke="#6b5440" stroke-width="1" opacity="0.4"/>
+  </g>
+
+  <!-- Highlight 3 -->
+  <g>
+    <circle cx="140" cy="1076" r="36" fill="none" stroke="#d4af7a" stroke-width="2"/>
+    <text x="140" y="1087" font-family="WenQuanYi Zen Hei" font-size="30" fill="#d4af7a" text-anchor="middle">03</text>
+    <text x="210" y="1068" font-family="WenQuanYi Zen Hei" font-size="46" font-weight="bold" fill="#ecd3a0">熱門髮型三強</text>
+    <text x="210" y="1122" font-family="WenQuanYi Zen Hei" font-size="30" fill="#e3dccf">高層次剪．小貓短髮．赫西燙</text>
+    <line x1="90" y1="1184" x2="990" y2="1184" stroke="#6b5440" stroke-width="1" opacity="0.4"/>
+  </g>
+
+  <!-- Highlight 4 -->
+  <g>
+    <circle cx="140" cy="1294" r="36" fill="none" stroke="#d4af7a" stroke-width="2"/>
+    <text x="140" y="1305" font-family="WenQuanYi Zen Hei" font-size="30" fill="#d4af7a" text-anchor="middle">04</text>
+    <text x="210" y="1286" font-family="WenQuanYi Zen Hei" font-size="46" font-weight="bold" fill="#ecd3a0">冬季話題單品</text>
+    <text x="210" y="1340" font-family="WenQuanYi Zen Hei" font-size="30" fill="#e3dccf">Earflap 護耳帽．撞色圍巾正夯</text>
+    <line x1="90" y1="1402" x2="990" y2="1402" stroke="#6b5440" stroke-width="1" opacity="0.4"/>
+  </g>
+
+  <!-- Highlight 5 -->
+  <g>
+    <circle cx="140" cy="1512" r="36" fill="none" stroke="#d4af7a" stroke-width="2"/>
+    <text x="140" y="1523" font-family="WenQuanYi Zen Hei" font-size="30" fill="#d4af7a" text-anchor="middle">05</text>
+    <text x="210" y="1504" font-family="WenQuanYi Zen Hei" font-size="46" font-weight="bold" fill="#ecd3a0">短影音新解法</text>
+    <text x="210" y="1558" font-family="WenQuanYi Zen Hei" font-size="30" fill="#e3dccf">真實感勝精緻包裝．口播關鍵字搶曝光</text>
+  </g>
+
+  <line x1="390" y1="1605" x2="690" y2="1605" stroke="url(#goldLine)" stroke-width="2"/>
+  <text x="540" y="1648" font-family="WenQuanYi Zen Hei" font-size="26" letter-spacing="4" fill="#a89484" text-anchor="middle">HAIR TREND DAILY ・ 美髮沙龍趨勢情報</text>
+</svg>
