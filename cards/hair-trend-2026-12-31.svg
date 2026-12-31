@@ -1,0 +1,87 @@
+<svg width="1080" height="1920" viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#15151a"/>
+      <stop offset="50%" stop-color="#0c0c10"/>
+      <stop offset="100%" stop-color="#17161a"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#b98a3e"/>
+      <stop offset="50%" stop-color="#f1d9a0"/>
+      <stop offset="100%" stop-color="#b98a3e"/>
+    </linearGradient>
+    <linearGradient id="goldV" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#f1d9a0"/>
+      <stop offset="100%" stop-color="#b98a3e"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="38%" r="55%">
+      <stop offset="0%" stop-color="#3a3228" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#0c0c10" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1080" height="1920" fill="url(#bg)"/>
+  <rect width="1080" height="1920" fill="url(#glow)"/>
+
+  <!-- subtle aqua accent wash referencing Pantone 2027 Aqua Splash -->
+  <ellipse cx="860" cy="260" rx="420" ry="260" fill="#3f8f8a" opacity="0.10"/>
+  <ellipse cx="160" cy="1680" rx="380" ry="240" fill="#3f8f8a" opacity="0.08"/>
+
+  <!-- outer frame (kept within 250px top/bottom safe margins: y 272-1648) -->
+  <rect x="56" y="272" width="968" height="1376" fill="none" stroke="url(#gold)" stroke-width="1.5" opacity="0.55"/>
+  <rect x="68" y="284" width="944" height="1352" fill="none" stroke="url(#gold)" stroke-width="1" opacity="0.3"/>
+
+  <!-- header (all content starts after y=250 safe margin) -->
+  <text x="540" y="330" text-anchor="middle" font-family="WenQuanYi Zen Hei, sans-serif" font-size="28" fill="#e9c98b" letter-spacing="10">每 日 美 髮 情 報</text>
+  <line x1="440" y1="364" x2="640" y2="364" stroke="url(#gold)" stroke-width="2"/>
+  <text x="540" y="404" text-anchor="middle" font-family="WenQuanYi Zen Hei, sans-serif" font-size="22" fill="#9a9a9f" letter-spacing="4">2026 . 12 . 31</text>
+
+  <!-- Title -->
+  <text x="540" y="548" text-anchor="middle" font-family="WenQuanYi Zen Hei, sans-serif" font-size="74" fill="#f6ecd9">今日美髮</text>
+  <text x="540" y="644" text-anchor="middle" font-family="WenQuanYi Zen Hei, sans-serif" font-size="74" fill="#f6ecd9">時尚趨勢</text>
+
+  <line x1="390" y1="694" x2="690" y2="694" stroke="url(#gold)" stroke-width="2"/>
+  <text x="540" y="734" text-anchor="middle" font-family="WenQuanYi Zen Hei, sans-serif" font-size="23" fill="#b7b7bb" letter-spacing="3">HAIR &amp; FASHION TREND DAILY</text>
+
+  <!-- Highlights -->
+  <g font-family="WenQuanYi Zen Hei, sans-serif">
+
+    <!-- 1 -->
+    <circle cx="150" cy="838" r="26" fill="none" stroke="url(#gold)" stroke-width="1.5"/>
+    <text x="150" y="847" text-anchor="middle" font-size="26" fill="#f1d9a0">01</text>
+    <text x="206" y="830" font-size="32" fill="#f3ead8">Pantone 2027代表色</text>
+    <text x="206" y="872" font-size="32" fill="#f3ead8">「Aqua Splash」水光藍綠登場</text>
+
+    <!-- 2 -->
+    <circle cx="150" cy="978" r="26" fill="none" stroke="url(#gold)" stroke-width="1.5"/>
+    <text x="150" y="987" text-anchor="middle" font-size="26" fill="#f1d9a0">02</text>
+    <text x="206" y="970" font-size="32" fill="#f3ead8">冬季髮色回歸霧感棕</text>
+    <text x="206" y="1012" font-size="32" fill="#f3ead8">奶茶棕、冷霧棕最受青睞</text>
+
+    <!-- 3 -->
+    <circle cx="150" cy="1118" r="26" fill="none" stroke="url(#gold)" stroke-width="1.5"/>
+    <text x="150" y="1127" text-anchor="middle" font-size="26" fill="#f1d9a0">03</text>
+    <text x="206" y="1110" font-size="32" fill="#f3ead8">Dior 2027春妝「檸檬花」</text>
+    <text x="206" y="1152" font-size="32" fill="#f3ead8">系列元旦率先開賣</text>
+
+    <!-- 4 -->
+    <circle cx="150" cy="1258" r="26" fill="none" stroke="url(#gold)" stroke-width="1.5"/>
+    <text x="150" y="1267" text-anchor="middle" font-size="26" fill="#f1d9a0">04</text>
+    <text x="206" y="1250" font-size="32" fill="#f3ead8">高層次剪＋鬆弛感捲度</text>
+    <text x="206" y="1292" font-size="32" fill="#f3ead8">詢問度持續攀升</text>
+
+    <!-- 5 -->
+    <circle cx="150" cy="1398" r="26" fill="none" stroke="url(#gold)" stroke-width="1.5"/>
+    <text x="150" y="1407" text-anchor="middle" font-size="26" fill="#f1d9a0">05</text>
+    <text x="206" y="1390" font-size="32" fill="#f3ead8">短影音黃金3秒鉤子</text>
+    <text x="206" y="1432" font-size="32" fill="#f3ead8">前後對比最吸睛</text>
+
+  </g>
+
+  <line x1="390" y1="1500" x2="690" y2="1500" stroke="url(#gold)" stroke-width="1.5" opacity="0.7"/>
+
+  <!-- footer (ends before y=1670 bottom safe margin) -->
+  <text x="540" y="1548" text-anchor="middle" font-family="WenQuanYi Zen Hei, sans-serif" font-size="25" fill="#d8c08f" letter-spacing="6">SALON TREND REPORT</text>
+  <text x="540" y="1596" text-anchor="middle" font-family="WenQuanYi Zen Hei, sans-serif" font-size="22" fill="#78787c" letter-spacing="3">完整報告請見官方頻道</text>
+
+</svg>
