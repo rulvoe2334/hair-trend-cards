@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1920" viewBox="0 0 1080 1920">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0c0b0a"/>
+      <stop offset="55%" stop-color="#181410"/>
+      <stop offset="100%" stop-color="#0d0c0b"/>
+    </linearGradient>
+    <linearGradient id="goldline" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#cfa765" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#e8c874" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#cfa765" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="0%" r="75%">
+      <stop offset="0%" stop-color="#3a2f1f" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#0c0b0a" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1080" height="1920" fill="url(#bg)"/>
+  <rect width="1080" height="900" fill="url(#glow)"/>
+
+  <!-- decorative frame corners -->
+  <g stroke="#9c7f45" stroke-width="2" opacity="0.8">
+    <path d="M 70 300 L 70 260 L 120 260" fill="none"/>
+    <path d="M 1010 300 L 1010 260 L 960 260" fill="none"/>
+    <path d="M 70 1650 L 70 1690 L 120 1690" fill="none"/>
+    <path d="M 1010 1650 L 1010 1690 L 960 1690" fill="none"/>
+  </g>
+
+  <!-- eyebrow label -->
+  <text x="540" y="340" text-anchor="middle" font-family="WenQuanYi Zen Hei" font-size="26" fill="#cfa765" letter-spacing="10">HAIR    BEAUTY    TREND</text>
+
+  <!-- title -->
+  <text x="540" y="445" text-anchor="middle" font-family="WenQuanYi Zen Hei" font-size="80" fill="#f5efe2" letter-spacing="6">今日美髮時尚趨勢</text>
+
+  <!-- date -->
+  <text x="540" y="505" text-anchor="middle" font-family="WenQuanYi Zen Hei" font-size="34" fill="#d9c28c" letter-spacing="8">2027 . 01 . 01</text>
+
+  <!-- divider -->
+  <rect x="140" y="555" width="800" height="2" fill="url(#goldline)"/>
+  <rect x="460" y="567" width="160" height="2" fill="#6fcfc0" opacity="0.8"/>
+
+  <!-- Item 1 -->
+  <text x="90" y="705" font-family="WenQuanYi Zen Hei" font-size="92" fill="#3a332a" stroke="#cfa765" stroke-width="1.5">01</text>
+  <text x="230" y="680" font-family="WenQuanYi Zen Hei" font-size="50" fill="#f5efe2" letter-spacing="2">年度代表色重磅登場</text>
+  <text x="230" y="725" font-family="WenQuanYi Zen Hei" font-size="29" fill="#b9ac8e" letter-spacing="1">水光藍綠 Aqua Splash・Pantone 2027</text>
+  <rect x="90" y="775" width="900" height="1" fill="#44382a"/>
+
+  <!-- Item 2 -->
+  <text x="90" y="895" font-family="WenQuanYi Zen Hei" font-size="92" fill="#3a332a" stroke="#cfa765" stroke-width="1.5">02</text>
+  <text x="230" y="870" font-family="WenQuanYi Zen Hei" font-size="50" fill="#f5efe2" letter-spacing="2">日系鮑伯頭詢問度稱霸</text>
+  <text x="230" y="915" font-family="WenQuanYi Zen Hei" font-size="29" fill="#b9ac8e" letter-spacing="1">國際搜尋量年增 71%</text>
+  <rect x="90" y="965" width="900" height="1" fill="#44382a"/>
+
+  <!-- Item 3 -->
+  <text x="90" y="1085" font-family="WenQuanYi Zen Hei" font-size="92" fill="#3a332a" stroke="#cfa765" stroke-width="1.5">03</text>
+  <text x="230" y="1060" font-family="WenQuanYi Zen Hei" font-size="50" fill="#f5efe2" letter-spacing="2">2027 髮色新關鍵字</text>
+  <text x="230" y="1105" font-family="WenQuanYi Zen Hei" font-size="29" fill="#b9ac8e" letter-spacing="1">黑茶棕・黑巧克力棕・橄欖霧棕</text>
+  <rect x="90" y="1155" width="900" height="1" fill="#44382a"/>
+
+  <!-- Item 4 -->
+  <text x="90" y="1275" font-family="WenQuanYi Zen Hei" font-size="92" fill="#3a332a" stroke="#cfa765" stroke-width="1.5">04</text>
+  <text x="230" y="1250" font-family="WenQuanYi Zen Hei" font-size="50" fill="#f5efe2" letter-spacing="2">AI 配色科技進駐沙龍</text>
+  <text x="230" y="1295" font-family="WenQuanYi Zen Hei" font-size="29" fill="#b9ac8e" letter-spacing="1">個人化診斷成服務新賣點</text>
+  <rect x="90" y="1345" width="900" height="1" fill="#44382a"/>
+
+  <!-- Item 5 -->
+  <text x="90" y="1465" font-family="WenQuanYi Zen Hei" font-size="92" fill="#3a332a" stroke="#cfa765" stroke-width="1.5">05</text>
+  <text x="230" y="1440" font-family="WenQuanYi Zen Hei" font-size="50" fill="#f5efe2" letter-spacing="2">精品美妝跨界持續升溫</text>
+  <text x="230" y="1485" font-family="WenQuanYi Zen Hei" font-size="29" fill="#b9ac8e" letter-spacing="1">LV 攜手彩妝大師 Pat McGrath</text>
+
+  <!-- bottom divider -->
+  <rect x="140" y="1575" width="800" height="2" fill="url(#goldline)"/>
+
+  <!-- footer -->
+  <text x="540" y="1640" text-anchor="middle" font-family="WenQuanYi Zen Hei" font-size="24" fill="#8a7a56" letter-spacing="6">每日美髮時尚趨勢 ・ DAILY   TREND</text>
+</svg>
