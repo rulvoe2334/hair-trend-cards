@@ -1,0 +1,92 @@
+<svg width="1080" height="1920" viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1b150e"/>
+      <stop offset="45%" stop-color="#14100b"/>
+      <stop offset="100%" stop-color="#0a0806"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="28%" r="45%">
+      <stop offset="0%" stop-color="#3a2f1c" stop-opacity="0.85"/>
+      <stop offset="60%" stop-color="#1b150e" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#1b150e" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="goldText" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#e9c98a"/>
+      <stop offset="50%" stop-color="#f6e6bd"/>
+      <stop offset="100%" stop-color="#e0b877"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1080" height="1920" fill="url(#bgGrad)"/>
+  <rect width="1080" height="1920" fill="url(#glow)"/>
+
+  <!-- subtle gold dust texture -->
+  <g fill="#cda86a" opacity="0.18">
+    <circle cx="95" cy="210" r="2.4"/><circle cx="180" cy="340" r="1.6"/><circle cx="930" cy="260" r="2.2"/>
+    <circle cx="860" cy="410" r="1.8"/><circle cx="60" cy="520" r="1.6"/><circle cx="1000" cy="560" r="2"/>
+    <circle cx="140" cy="690" r="1.4"/><circle cx="970" cy="720" r="1.8"/><circle cx="80" cy="900" r="2"/>
+    <circle cx="1010" cy="940" r="1.6"/><circle cx="110" cy="1120" r="1.8"/><circle cx="960" cy="1160" r="2.2"/>
+    <circle cx="70" cy="1340" r="1.6"/><circle cx="1000" cy="1380" r="1.8"/><circle cx="130" cy="1560" r="2"/>
+    <circle cx="940" cy="1600" r="1.6"/><circle cx="90" cy="1760" r="1.8"/><circle cx="980" cy="1800" r="2"/>
+  </g>
+
+  <!-- outer frame -->
+  <rect x="48" y="48" width="984" height="1824" fill="none" stroke="#cda86a" stroke-opacity="0.38" stroke-width="1.5"/>
+  <!-- corner accents -->
+  <g stroke="#e9c98a" stroke-width="2.5" stroke-opacity="0.85" fill="none">
+    <path d="M 48 130 L 48 48 L 130 48"/>
+    <path d="M 950 48 L 1032 48 L 1032 130"/>
+    <path d="M 1032 1790 L 1032 1872 L 950 1872"/>
+    <path d="M 130 1872 L 48 1872 L 48 1790"/>
+  </g>
+
+  <!-- Eyebrow -->
+  <text x="540" y="345" text-anchor="middle" font-family="Noto Sans CJK TC" font-weight="700" font-size="26" fill="#cda86a" letter-spacing="8">HAIR &amp; FASHION TREND REPORT</text>
+
+  <!-- Date -->
+  <text x="540" y="400" text-anchor="middle" font-family="Noto Serif CJK TC" font-weight="400" font-size="30" fill="#efe3c9" letter-spacing="4">2027 . 01 . 02</text>
+
+  <!-- divider with diamond -->
+  <line x1="300" y1="440" x2="505" y2="440" stroke="#cda86a" stroke-opacity="0.55" stroke-width="1.5"/>
+  <rect x="534" y="434" width="12" height="12" fill="#e9c98a" transform="rotate(45 540 440)"/>
+  <line x1="575" y1="440" x2="780" y2="440" stroke="#cda86a" stroke-opacity="0.55" stroke-width="1.5"/>
+
+  <!-- Title -->
+  <text x="540" y="560" text-anchor="middle" font-family="Noto Serif CJK TC" font-weight="700" font-size="88" fill="url(#goldText)">今日美髮</text>
+  <text x="540" y="665" text-anchor="middle" font-family="Noto Serif CJK TC" font-weight="700" font-size="88" fill="#f7f1e4">時尚趨勢</text>
+
+  <!-- subtitle -->
+  <text x="540" y="730" text-anchor="middle" font-family="Noto Sans CJK TC" font-weight="400" font-size="24" fill="#b9a888" letter-spacing="6">TODAY&#8217;S TOP HIGHLIGHTS</text>
+
+  <line x1="120" y1="780" x2="960" y2="780" stroke="#cda86a" stroke-opacity="0.28" stroke-width="1.5"/>
+
+  <!-- Highlight 1 -->
+  <text x="120" y="825" font-family="Noto Sans CJK TC" font-weight="700" font-size="26" fill="#cda86a" letter-spacing="3">01 · COLOR 色彩</text>
+  <text x="120" y="885" font-family="Noto Serif CJK TC" font-weight="700" font-size="44" fill="#f5ead9">焦點色：Aqua Splash 水綠藍</text>
+  <text x="120" y="930" font-family="Noto Sans CJK TC" font-weight="400" font-size="28" fill="#c7b89a">Pantone 2027年度代表色，局部挑染正夯</text>
+  <line x1="120" y1="955" x2="960" y2="955" stroke="#cda86a" stroke-opacity="0.22" stroke-width="1.2"/>
+
+  <!-- Highlight 2 -->
+  <text x="120" y="997" font-family="Noto Sans CJK TC" font-weight="700" font-size="26" fill="#cda86a" letter-spacing="3">02 · HAIR COLOR 髮色</text>
+  <text x="120" y="1057" font-family="Noto Serif CJK TC" font-weight="700" font-size="44" fill="#f5ead9">卡其灰棕 × 蒲公英金</text>
+  <text x="120" y="1102" font-family="Noto Sans CJK TC" font-weight="400" font-size="28" fill="#c7b89a">灰髮漸層、低調奢華自然感當道</text>
+  <line x1="120" y1="1127" x2="960" y2="1127" stroke="#cda86a" stroke-opacity="0.22" stroke-width="1.2"/>
+
+  <!-- Highlight 3 -->
+  <text x="120" y="1169" font-family="Noto Sans CJK TC" font-weight="700" font-size="26" fill="#cda86a" letter-spacing="3">03 · HAIRSTYLE 髮型</text>
+  <text x="120" y="1229" font-family="Noto Serif CJK TC" font-weight="700" font-size="44" fill="#f5ead9">韓系小臉層次剪 + Lob中長髮</text>
+  <text x="120" y="1274" font-family="Noto Sans CJK TC" font-weight="400" font-size="28" fill="#c7b89a">詢問度飆升，臉周層次修飾是關鍵</text>
+  <line x1="120" y1="1299" x2="960" y2="1299" stroke="#cda86a" stroke-opacity="0.22" stroke-width="1.2"/>
+
+  <!-- Highlight 4 -->
+  <text x="120" y="1341" font-family="Noto Sans CJK TC" font-weight="700" font-size="26" fill="#cda86a" letter-spacing="3">04 · LUXURY 精品</text>
+  <text x="120" y="1401" font-family="Noto Serif CJK TC" font-weight="700" font-size="44" fill="#f5ead9">LV跨界彩妝 La Beauté 延燒</text>
+  <text x="120" y="1446" font-family="Noto Sans CJK TC" font-weight="400" font-size="28" fill="#c7b89a">Pat McGrath操刀，精品美妝話題不斷</text>
+  <line x1="120" y1="1471" x2="960" y2="1471" stroke="#cda86a" stroke-opacity="0.22" stroke-width="1.2"/>
+
+  <!-- Highlight 5 -->
+  <text x="120" y="1513" font-family="Noto Sans CJK TC" font-weight="700" font-size="26" fill="#cda86a" letter-spacing="3">05 · BUSINESS 經營</text>
+  <text x="120" y="1573" font-family="Noto Serif CJK TC" font-weight="700" font-size="44" fill="#f5ead9">沙龍經營兩極化</text>
+  <text x="120" y="1618" font-family="Noto Sans CJK TC" font-weight="400" font-size="28" fill="#c7b89a">頭皮SPA、頂級客製服務成長空間最大</text>
+
+</svg>
